@@ -1,0 +1,5 @@
+# Annotation files are distributed as release assets
+data/*.gtf
+# Temporary files written by the pipeline
+tmp/*
+!tmp/.gitkeep
